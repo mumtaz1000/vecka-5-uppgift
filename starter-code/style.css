@@ -176,3 +176,13 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     white-space: nowrap;
     border: 0;
 }
+
+footer {
+    display: flex;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: row;
+}
+
