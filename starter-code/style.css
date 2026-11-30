@@ -114,6 +114,20 @@ p {
     background: var(--purple-400);
 }
 
+header {
+    display: flex;
+    justify-content: space-around;
+}
+
+.logo {
+
+}
+
+.nav-menu {
+    li {
+        display: inline-block;
+    }
+}
 
 /* Kevin Powell's content-grid layout pattern */
 /*
