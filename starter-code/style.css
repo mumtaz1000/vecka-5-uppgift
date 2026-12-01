@@ -204,6 +204,14 @@ li {
 
 .intro {
     padding-block-end: 1em;
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width:300px) {
+    .intro {
+        flex-direction: row;
+    }
 }
 
 span {
@@ -214,6 +222,11 @@ span {
     color:var(--blue-800);
     font-weight: var(--font-bold);
 
+}
+
+.button-basic {
+    border:1px solid var(--blue-800);
+    color: var(--blue-800);
 }
 /* Kevin Powell's content-grid layout pattern */
 /*
