@@ -197,6 +197,40 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     border: 0;
 }
 
+.find-event {
+    display: grid;
+    background-color: var(--blue-100);
+    gap: 1rem;
+    padding: 4rem;
+}
+
+form {
+    display: grid;
+    gap: 1em;
+
+    @media (width > 720px ) {
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+
+    div {
+        display: grid;
+    }
+
+}
+
+label {
+    display: block;
+}
+
+input {
+    /* To fix the input text field overflow 
+    because input by default have min-width 
+    on them.*/
+    width: 100%;
+    padding: 1em;
+    border-radius: 8px;
+}
+
 footer {
     display: flex;
     background-color: var(--gray-950);
