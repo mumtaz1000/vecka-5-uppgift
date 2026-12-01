@@ -134,13 +134,25 @@ p {
     background: var(--purple-400);
 }
 
+header,
+main,
+footer {
+    padding: 1rem 4rem;
+}
+
 header {
     display: flex;
     justify-content: space-around;
 }
 
 .logo {
-
+    display: flex;
+    flex-wrap: nowrap;
+    flex-direction: row;
+    h3 {
+        font-size: 1.5rem;
+        font-weight: var(--font-bold);
+    }
 }
 
 .nav-menu {
@@ -201,7 +213,7 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     display: grid;
     background-color: var(--blue-100);
     gap: 1rem;
-    padding: 4rem;
+    padding: 1em 4em;
 }
 
 form {
@@ -227,19 +239,47 @@ input {
     because input by default have min-width 
     on them.*/
     width: 100%;
-    padding: 1em;
-    border-radius: 8px;
+    
+}
+
+input,
+select,
+button {
+    padding: 0.5em;
+    border-radius: 3px;
+    border: 0;
+}
+
+button {
+    background-color: var(--blue-800);
+    color: var(--blue-100)
 }
 
 footer {
     display: flex;
+    flex-wrap: wrap;
     background-color: var(--gray-950);
     color: var(--gray-100);
+    padding: 2em;
+    flex:auto 0;
+
+    li:first-child {
+    font-size: 1rem;
+    line-height: var(--text-4xl--line-height);
+    font-weight: var(--font-bold);
+}
+    li {
+        font-size: 0.87rem;
+        line-height: calc(1.25 / 0.875);
+    }
+
+    .social-media {
+        
+    }
+    
 }
 
-.contact-info {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
-}
+
+
+
 
