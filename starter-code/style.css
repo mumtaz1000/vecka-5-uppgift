@@ -204,13 +204,44 @@ li {
 
 .intro {
     padding-block-end: 1em;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+    'text text main-event event-decor'
+    'text text main-event event-image';
+    grid-gap: 0.15em;
 }
+.intro-text {
+        grid-area: text;
+        div {
+            display: flex;
+            gap: 0.5em;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            margin-block-start: 1em;
+        }
 
+    }
+    .main-event-image {
+        grid-area: main-event;
+        background-image: url('https://picsum.photos/id/237/200/300');
+        border-radius: 5px;
+        background-position: contain;
+    }
+    .event-decoration-image {
+        border-radius: 5px;
+        grid-area: event-decor;
+        background-image: url('https://picsum.photos/id/237/200/300');
+    }
+    .event-image {
+        border-radius: 5px;
+        grid-area: event-image;
+        background-image: url('https://picsum.photos/id/237/200/300');
+    }
 @media (min-width:300px) {
     .intro {
-        flex-direction: row;
+        
     }
 }
 
@@ -277,7 +308,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
 }
 
 .find-event {
-    display: grid;
     background-color: var(--blue-100);
     gap: 1rem;
     padding: 1em 4em;
@@ -322,6 +352,12 @@ button {
 .button-primary {
     background-color: var(--blue-800);
     color: var(--blue-100)
+}
+
+.event-cards {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(3, 1fr);
 }
 
 footer {
