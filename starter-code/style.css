@@ -146,6 +146,7 @@ li {
     }
 
 
+/* Navbar css design */
 
 .navbar-desktop {
     display: flex;
@@ -190,7 +191,7 @@ li {
 
 
 @media (max-width: 800px) {
-    .navbar-links, .navbar-actions {
+    .navbar-links, .navbar-actions > .button-primary {
         display: none;
     }
 
@@ -199,6 +200,21 @@ li {
     }
 }
 
+/* Intro section css design*/
+
+.intro {
+    padding-block-end: 1em;
+}
+
+span {
+    padding: 0.25em 0.5em;
+    background-color: var(--blue-100);
+    font-size: 0.75rem;
+    line-height: calc(1/0.75);
+    color:var(--blue-800);
+    font-weight: var(--font-bold);
+
+}
 /* Kevin Powell's content-grid layout pattern */
 /*
 See these for more info:
@@ -252,10 +268,6 @@ https://www.youtube.com/watch?v=cf-J4ffMBfo
     background-color: var(--blue-100);
     gap: 1rem;
     padding: 1em 4em;
-}
-
-.intro {
-    padding-block-end: 1em;
 }
 
 form {
