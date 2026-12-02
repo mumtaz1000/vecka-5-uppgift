@@ -2,6 +2,9 @@
 /* Create variable for for example font size */
 /* Remove unnecessary comments*/
 
+/* Inspiration is taken from tailwindcss */
+/* For example font size, font weight max-width size and other stuff*/
+
 :root {
     /* Fonts */
     --font-inter: 'Inter', system-ui, -apple-system, sans-serif;
@@ -53,6 +56,8 @@
     /* Font weight */
     --font-bold: 700;
 
+    /* Breakpoint */
+    --md: 48rem;
 }
 
 /* ==========================================
@@ -190,7 +195,7 @@ li {
 }
 
 
-@media (max-width: 800px) {
+@media (max-width: var(--md)) {
     .navbar-links, .navbar-actions > .button-primary {
         display: none;
     }
@@ -239,9 +244,13 @@ li {
         grid-area: event-image;
         background-image: url('https://picsum.photos/id/237/200/300');
     }
-@media (min-width:300px) {
+@media (max-width:40rem) {
     .intro {
-        
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+    'text text text'
+    'main-event event-decor event-image';
     }
 }
 
