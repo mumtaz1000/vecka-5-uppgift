@@ -431,18 +431,28 @@ button {
     background-color: var(--mint-200);
     display: grid;
 
-    @media(max-width > 40rem) {
+    @media(min-width: 40rem) {
     grid-template-columns: repeat(3, 1fr);
     }
 }
 .relevant-info > div {
         display: flex;
-        flex-direction: row;
+        flex-direction: column;
         padding: 0.8em;
+        text-align: center;
         div {
             padding: 0.8em;
         }
+        @media(min-width: 40rem) {
+            flex-direction: row;
+            text-align: left;
+    }
 }
+
+.relevant-info-icon {
+    margin: 0 auto;
+}
+
 footer {
     display: flex;
     flex-wrap: wrap;
