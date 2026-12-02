@@ -428,7 +428,7 @@ button {
 }
 
 .relevant-info {
-    background-color: var(--mint-200);
+    background-color: var(--mint-50);
     display: grid;
 
     @media(min-width: 40rem) {
@@ -453,6 +453,11 @@ button {
     margin: 0 auto;
 }
 
+.relevant-info-icon > button {
+    border-radius: 50%;
+    background-color: var(--mint-200);
+}
+
 footer {
     display: flex;
     flex-wrap: wrap;
@@ -465,8 +470,26 @@ footer {
     font-size: 1rem;
     line-height: var(--text-4xl--line-height);
     font-weight: var(--font-bold);
+}   
 }
-    
+
+.social-media-icons {
+    display: flex;
+    justify-content: flex-start;
+
+    button {
+        border-radius: 100%;
+        border: 1px solid var(--white);
+        color: var(--white);
+        background-color: var(--gray-950);
+    }
+}
+
+.footer-info {
+    display: grid;
+    div {
+        padding: 0.5em 0;
+    }
 }
 
 
