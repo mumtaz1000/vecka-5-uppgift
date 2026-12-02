@@ -160,7 +160,8 @@ p {
     background: var(--purple-400);
 }
 
-main,
+.intro,
+.event-cards,
 .navbar-desktop,
 footer {
     padding: 1rem 4rem;
@@ -216,7 +217,7 @@ li {
 }
 
 
-@media (max-width: var(--md)) {
+@media (max-width: 48rem) {
     .navbar-links, .navbar-actions > .button-primary {
         display: none;
     }
@@ -265,7 +266,7 @@ li {
         grid-area: event-image;
         background-image: url('https://picsum.photos/id/237/200/300');
     }
-@media (max-width: var(--sm)) {
+@media (max-width: 40rem) {
     .intro {
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(2, 1fr);
@@ -426,8 +427,22 @@ button {
 
 }
 
+.relevant-info {
+    background-color: var(--mint-200);
+    display: grid;
 
-
+    @media(max-width > 40rem) {
+    grid-template-columns: repeat(3, 1fr);
+    }
+}
+.relevant-info > div {
+        display: flex;
+        flex-direction: row;
+        padding: 0.8em;
+        div {
+            padding: 0.8em;
+        }
+}
 footer {
     display: flex;
     flex-wrap: wrap;
