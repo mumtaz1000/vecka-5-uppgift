@@ -473,16 +473,23 @@ footer {
     background-color: var(--gray-950);
     color: var(--gray-100);
     padding: 2em;
-    flex:auto 0;
-
+    justify-content: space-between;
     div {
         max-width: 300px;
+        padding: 0.5em 0;
+            ul {
+                padding-top: 1em;
+            }
     }
+    
     li:first-child {
     font-size: 1rem;
     line-height: var(--text-4xl--line-height);
     font-weight: var(--font-bold);
 }   
+    li {
+        line-height: 2.5em;
+    }
 }
 
 .social-media-icons {
@@ -499,9 +506,6 @@ footer {
 
 .footer-info {
     display: grid;
-    div {
-        padding: 0.5em 0;
-    }
 }
 
 
