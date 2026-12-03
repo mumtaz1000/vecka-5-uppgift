@@ -1,13 +1,12 @@
-# Copyright Notice
+# README
 
-**Copyright © Lexicon. All rights reserved.**
+This file contains information regarding copyright and license.
 
-# License & Attribution
+## LICENSE
 
-Code: My original contributions are licensed under the MIT License.
-Design & Educational Materials: This project is based on an educational exercise by Lexicon. Designs, instructions, starter code, and assets owned by Lexicon are © Lexicon. All rights reserved. These materials are not covered by my chosen license.
-See COPYRIGHT.md for details.
+This license is valid for all the code and files that are inside starter-code repo.
 
-## Third-Party Materials
+## COPYRIGHT.md
 
-Third-party resources remain subject to their respective licenses and attribution requirements.
+This file is applicable to whole project.
+
