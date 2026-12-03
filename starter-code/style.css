@@ -161,7 +161,7 @@ p {
 }
 
 .intro,
-.event-cards,
+.events,
 .navbar-desktop,
 footer {
     padding: 1rem 4rem;
@@ -239,8 +239,11 @@ li {
     'text text main-event event-image';
     grid-gap: 0.15em;
 }
-.intro-text {
+.intro article {
         grid-area: text;
+        h1{
+            margin: 0.25em 0;
+        }
         div {
             display: flex;
             gap: 0.5em;
@@ -371,6 +374,8 @@ form {
 
 label {
     display: block;
+    font-size: var(--text-xs);
+    font-weight: var(--font-bold);
 }
 
 input {
@@ -403,10 +408,14 @@ button {
 
 .card {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    border: 1px solid var(--gray-100);
+    border-radius: 5px;
 
     .card-image img {
         object-fit: cover;
+        img {
+            resize: both;
+        }
     }
     .card-text {
         padding: 0.25em;
@@ -466,6 +475,9 @@ footer {
     padding: 2em;
     flex:auto 0;
 
+    div {
+        max-width: 300px;
+    }
     li:first-child {
     font-size: 1rem;
     line-height: var(--text-4xl--line-height);

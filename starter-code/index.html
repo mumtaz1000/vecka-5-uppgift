@@ -16,8 +16,8 @@
 
 <body>
     <!-- Header -->
-    <header class="nav-01">
-        <nav class="nav-01__bar navbar-desktop">
+    <header>
+        <nav class="navbar-desktop">
             <a href="#" class="navbar-logo">
                 <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"
                     aria-hidden="true">
@@ -58,28 +58,21 @@
     <!-- Main content -->
     <main>
         <section class="intro">
-            <div class="intro-text">
+            <article>
                 <span>Upptäck. Upplev. Minns.</span>
                 <h1>Hitta lokala evenemang du kommer älska</h1>
-
-
-                Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.
-
+                <p>Från konserter och marknader till workshops och familjeaktiviteter. Upptäck vad som händer nära dig.</p>
                 <div>
                     <button class="button-primary">Utforska evenemang</button>
                     <button class="button-basic">Se helgens tips</button>
                 </div>
-
-            </div>
+            </article>
             <div class="main-event-image"></div>
             <div class="event-decoration-image"></div>
             <div class="event-image"></div>
-
-
         </section>
         <section class="find-event">
-            Hitta rätt evenemang
-
+            <h3>Hitta rätt evenemang</h3>
             <form action="" method="get">
                 <div>
                     <label for="search-event">
@@ -89,9 +82,7 @@
                         placeholder="Sök på t.ex. konsert, yoga...">
                 </div>
                 <div>
-                    <label for="event-category" style="display: block;">
-
-                        Kategori</label>
+                    <label for="event-category">Kategori</label>
                     <select name="event-category" id="event-category">
                         <option value="">Alla kategorier</option>
                         <option value="konsert">Konsert</option>
@@ -103,15 +94,12 @@
                 </div>
                 <div>
                     <label for="event-date">Datum</label>
-                    <input type="date" name="event-date" id="event-date">
+                    <input type="date" name="event-date" id="event-date" >
                 </div>
                 <div>
                     <button class="button-primary" type="submit">Sök evenemang</button>
                 </div>
             </form>
-
-
-
         </section>
         <section class="events">
             <!-- heart icon -->
